@@ -1,0 +1,14 @@
+@echo off
+set PYTHON=python
+set GIT=
+set VENV_DIR=
+:: Argumentos clave:
+:: --listen: Permite acceso desde otros dispositivos (móvil)
+:: --api: Habilita la API para apps externas
+:: --disable-nan-check: Evita errores en GPUs menos potentes
+:: --no-half-vae: Mejora calidad en algunas tarjetas
+set COMMANDLINE_ARGS=--listen --api --disable-nan-check --no-half-vae
+
+echo Iniciando servidor web...
+call python launch.py %COMMANDLINE_ARGS%
+pause

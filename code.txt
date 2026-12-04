@@ -1,0 +1,10 @@
+SD-Web-App/
+├── manifest.json          # Nuevo: Hace que funcione como App en móviles
+├── service-worker.js      # Nuevo: Permite funcionamiento offline/caché
+├── launch.py              # Modificado: Sin censura y modo web
+├── requirements.txt       # Limpio: Solo lo esencial
+├── webui-user.bat         # Modificado: Optimizado para Windows/Web
+├── webui.py               # Core original (no tocar)
+├── modules/               # Core original (no tocar)
+├── models/                # Aquí pones tus modelos .safetensors
+└── outputs/               # Donde salen las fotos
